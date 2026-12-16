@@ -1,19 +1,19 @@
 {
-  "scanned_at": "2026-12-15T13:35:30.729689",
+  "scanned_at": "2026-12-16T08:17:19.554605",
   "stocks": [
+    {
+      "ticker": "TUCLK",
+      "fisher": -3.889,
+      "type": "oversold"
+    },
     {
       "ticker": "GENTS",
       "fisher": -3.5973,
       "type": "oversold"
     },
     {
-      "ticker": "TUCLK",
-      "fisher": -3.4696,
-      "type": "oversold"
-    },
-    {
-      "ticker": "ISBIR",
-      "fisher": -3.276,
+      "ticker": "ERBOS",
+      "fisher": -3.3928,
       "type": "oversold"
     },
     {
@@ -27,8 +27,8 @@
       "type": "oversold"
     },
     {
-      "ticker": "ERBOS",
-      "fisher": -3.0686,
+      "ticker": "ISBIR",
+      "fisher": -3.0643,
       "type": "oversold"
     },
     {
@@ -37,23 +37,38 @@
       "type": "oversold"
     },
     {
-      "ticker": "DERHL",
-      "fisher": -2.9293,
+      "ticker": "MERIT",
+      "fisher": -2.9182,
       "type": "oversold"
     },
     {
       "ticker": "DGATE",
-      "fisher": -2.9192,
+      "fisher": -2.6275,
       "type": "oversold"
     },
     {
-      "ticker": "MERIT",
-      "fisher": -2.877,
+      "ticker": "FROTO",
+      "fisher": -2.6005,
+      "type": "oversold"
+    },
+    {
+      "ticker": "DERHL",
+      "fisher": -2.5711,
+      "type": "oversold"
+    },
+    {
+      "ticker": "AKSA",
+      "fisher": -2.5656,
       "type": "oversold"
     },
     {
       "ticker": "BAYRK",
-      "fisher": -2.5639,
+      "fisher": -2.4953,
+      "type": "oversold"
+    },
+    {
+      "ticker": "KCHOL",
+      "fisher": -2.4734,
       "type": "oversold"
     },
     {
@@ -62,28 +77,28 @@
       "type": "oversold"
     },
     {
-      "ticker": "KCHOL",
-      "fisher": -2.4591,
-      "type": "oversold"
-    },
-    {
-      "ticker": "SILVR",
-      "fisher": -2.4495,
-      "type": "oversold"
-    },
-    {
-      "ticker": "TTKOM",
-      "fisher": -2.3827,
-      "type": "oversold"
-    },
-    {
-      "ticker": "FROTO",
-      "fisher": -2.3714,
+      "ticker": "ORCAY",
+      "fisher": -2.4573,
       "type": "oversold"
     },
     {
       "ticker": "BRKSN",
-      "fisher": -2.3646,
+      "fisher": -2.3887,
+      "type": "oversold"
+    },
+    {
+      "ticker": "SILVR",
+      "fisher": -2.3789,
+      "type": "oversold"
+    },
+    {
+      "ticker": "AKBNK",
+      "fisher": -2.371,
+      "type": "oversold"
+    },
+    {
+      "ticker": "OYAYO",
+      "fisher": -2.37,
       "type": "oversold"
     },
     {
@@ -92,78 +107,98 @@
       "type": "oversold"
     },
     {
-      "ticker": "AKSA",
-      "fisher": -2.3216,
+      "ticker": "OSMEN",
+      "fisher": -2.3237,
       "type": "oversold"
     },
     {
-      "ticker": "OYAYO",
-      "fisher": -2.3203,
-      "type": "oversold"
-    },
-    {
-      "ticker": "HURGZ",
-      "fisher": -2.2761,
-      "type": "oversold"
-    },
-    {
-      "ticker": "ORCAY",
-      "fisher": -2.272,
-      "type": "oversold"
-    },
-    {
-      "ticker": "MEGAP",
-      "fisher": -2.2584,
-      "type": "oversold"
-    },
-    {
-      "ticker": "AYGAZ",
-      "fisher": -2.2306,
-      "type": "oversold"
-    },
-    {
-      "ticker": "TLMAN",
-      "fisher": -2.2218,
-      "type": "oversold"
-    },
-    {
-      "ticker": "YAPRK",
-      "fisher": -2.2205,
-      "type": "oversold"
-    },
-    {
-      "ticker": "AKBNK",
-      "fisher": -2.1827,
+      "ticker": "JANTS",
+      "fisher": -2.2987,
       "type": "oversold"
     },
     {
       "ticker": "GLYHO",
-      "fisher": -2.1609,
+      "fisher": -2.2578,
       "type": "oversold"
     },
     {
-      "ticker": "ODAS",
-      "fisher": -2.1588,
+      "ticker": "ISSEN",
+      "fisher": -2.2559,
       "type": "oversold"
     },
     {
-      "ticker": "USAK",
-      "fisher": -2.1355,
+      "ticker": "YAPRK",
+      "fisher": -2.2104,
       "type": "oversold"
     },
     {
-      "ticker": "METRO",
-      "fisher": -2.1087,
+      "ticker": "EGPRO",
+      "fisher": -2.1963,
+      "type": "oversold"
+    },
+    {
+      "ticker": "CEMAS",
+      "fisher": -2.1866,
+      "type": "oversold"
+    },
+    {
+      "ticker": "AYGAZ",
+      "fisher": -2.1863,
+      "type": "oversold"
+    },
+    {
+      "ticker": "ISCTR",
+      "fisher": -2.1844,
       "type": "oversold"
     },
     {
       "ticker": "RUBNS",
-      "fisher": -2.0688,
+      "fisher": -2.1771,
+      "type": "oversold"
+    },
+    {
+      "ticker": "DOAS",
+      "fisher": -2.1621,
+      "type": "oversold"
+    },
+    {
+      "ticker": "KSTUR",
+      "fisher": -2.1413,
+      "type": "oversold"
+    },
+    {
+      "ticker": "TTKOM",
+      "fisher": -2.141,
+      "type": "oversold"
+    },
+    {
+      "ticker": "HURGZ",
+      "fisher": -2.136,
       "type": "oversold"
     },
     {
       "ticker": "TSKB",
-      "fisher": -2.0623,
+      "fisher": -2.1283,
+      "type": "oversold"
+    },
+    {
+      "ticker": "ODAS",
+      "fisher": -2.1239,
+      "type": "oversold"
+    },
+    {
+      "ticker": "TLMAN",
+      "fisher": -2.1237,
+      "type": "oversold"
+    },
+    {
+      "ticker": "METRO",
+      "fisher": -2.1212,
+      "type": "oversold"
+    },
+    {
+      "ticker": "NTHOL",
+      "fisher": -2.0833,
       "type": "oversold"
     },
     {
@@ -172,23 +207,13 @@
       "type": "oversold"
     },
     {
-      "ticker": "EGPRO",
-      "fisher": -2.0477,
+      "ticker": "KONYA",
+      "fisher": -2.0309,
       "type": "oversold"
     },
     {
       "ticker": "ULAS",
-      "fisher": -2.038,
-      "type": "oversold"
-    },
-    {
-      "ticker": "DOAS",
-      "fisher": -2.0344,
-      "type": "oversold"
-    },
-    {
-      "ticker": "CEMAS",
-      "fisher": -2.0336,
+      "fisher": -2.022,
       "type": "oversold"
     },
     {
@@ -197,128 +222,93 @@
       "type": "oversold"
     },
     {
-      "ticker": "JANTS",
-      "fisher": -2.0122,
-      "type": "oversold"
-    },
-    {
-      "ticker": "KSTUR",
-      "fisher": -2.0109,
-      "type": "oversold"
-    },
-    {
-      "ticker": "ISCTR",
-      "fisher": -2.0084,
-      "type": "oversold"
-    },
-    {
-      "ticker": "ISSEN",
-      "fisher": -1.9888,
-      "type": "oversold"
-    },
-    {
-      "ticker": "KONYA",
-      "fisher": -1.9459,
-      "type": "oversold"
-    },
-    {
-      "ticker": "BAGFS",
-      "fisher": -1.923,
-      "type": "oversold"
-    },
-    {
-      "ticker": "POLTK",
-      "fisher": -1.9079,
-      "type": "oversold"
-    },
-    {
-      "ticker": "KLMSN",
-      "fisher": -1.905,
-      "type": "oversold"
-    },
-    {
-      "ticker": "SAHOL",
-      "fisher": -1.8914,
-      "type": "oversold"
-    },
-    {
-      "ticker": "NTGAZ",
-      "fisher": -1.886,
-      "type": "oversold"
-    },
-    {
-      "ticker": "MEPET",
-      "fisher": -1.8799,
+      "ticker": "KARSN",
+      "fisher": -1.9701,
       "type": "oversold"
     },
     {
       "ticker": "EDIP",
-      "fisher": -1.8767,
+      "fisher": -1.9583,
+      "type": "oversold"
+    },
+    {
+      "ticker": "KLMSN",
+      "fisher": -1.9544,
+      "type": "oversold"
+    },
+    {
+      "ticker": "SAHOL",
+      "fisher": -1.9483,
       "type": "oversold"
     },
     {
       "ticker": "MMCAS",
-      "fisher": -1.8708,
+      "fisher": -1.9412,
       "type": "oversold"
     },
     {
-      "ticker": "OSMEN",
-      "fisher": -1.8426,
+      "ticker": "MEGAP",
+      "fisher": -1.941,
       "type": "oversold"
     },
     {
-      "ticker": "SNPAM",
-      "fisher": -1.8398,
-      "type": "oversold"
-    },
-    {
-      "ticker": "SOKE",
-      "fisher": -1.8169,
-      "type": "oversold"
-    },
-    {
-      "ticker": "KLKIM",
-      "fisher": -1.8077,
-      "type": "oversold"
-    },
-    {
-      "ticker": "INTEM",
-      "fisher": -1.7935,
-      "type": "oversold"
-    },
-    {
-      "ticker": "DESPC",
-      "fisher": -1.7786,
-      "type": "oversold"
-    },
-    {
-      "ticker": "SISE",
-      "fisher": -1.761,
-      "type": "oversold"
-    },
-    {
-      "ticker": "TMSN",
-      "fisher": -1.7546,
-      "type": "oversold"
-    },
-    {
-      "ticker": "KUTPO",
-      "fisher": -1.7427,
+      "ticker": "MEPET",
+      "fisher": -1.9397,
       "type": "oversold"
     },
     {
       "ticker": "BSOKE",
-      "fisher": -1.7392,
+      "fisher": -1.9215,
       "type": "oversold"
     },
     {
-      "ticker": "SEKFK",
-      "fisher": -1.7094,
+      "ticker": "SNPAM",
+      "fisher": -1.9175,
       "type": "oversold"
     },
     {
       "ticker": "FRIGO",
-      "fisher": -1.7003,
+      "fisher": -1.9085,
+      "type": "oversold"
+    },
+    {
+      "ticker": "SISE",
+      "fisher": -1.9069,
+      "type": "oversold"
+    },
+    {
+      "ticker": "BAGFS",
+      "fisher": -1.8981,
+      "type": "oversold"
+    },
+    {
+      "ticker": "INTEM",
+      "fisher": -1.898,
+      "type": "oversold"
+    },
+    {
+      "ticker": "SEYKM",
+      "fisher": -1.8109,
+      "type": "oversold"
+    },
+    {
+      "ticker": "NTGAZ",
+      "fisher": -1.7579,
+      "type": "oversold"
+    },
+    {
+      "ticker": "POLTK",
+      "fisher": -1.7436,
+      "type": "oversold"
+    },
+    {
+      "ticker": "KLKIM",
+      "fisher": -1.7022,
+      "type": "oversold"
+    },
+    {
+      "ticker": "YKBNK",
+      "fisher": -1.6891,
       "type": "oversold"
     },
     {
@@ -327,33 +317,13 @@
       "type": "oversold"
     },
     {
-      "ticker": "OTKAR",
-      "fisher": -1.639,
+      "ticker": "TMSN",
+      "fisher": -1.6344,
       "type": "oversold"
     },
     {
-      "ticker": "NTHOL",
-      "fisher": -1.6339,
-      "type": "oversold"
-    },
-    {
-      "ticker": "KARSN",
-      "fisher": -1.6311,
-      "type": "oversold"
-    },
-    {
-      "ticker": "OYAKC",
-      "fisher": -1.6076,
-      "type": "oversold"
-    },
-    {
-      "ticker": "YATAS",
-      "fisher": -1.5937,
-      "type": "oversold"
-    },
-    {
-      "ticker": "PETKM",
-      "fisher": -1.5871,
+      "ticker": "USAK",
+      "fisher": -1.6258,
       "type": "oversold"
     },
     {
@@ -362,13 +332,18 @@
       "type": "oversold"
     },
     {
-      "ticker": "ENKAI",
-      "fisher": -1.5444,
+      "ticker": "SEKFK",
+      "fisher": -1.5669,
       "type": "oversold"
     },
     {
-      "ticker": "YKBNK",
-      "fisher": -1.5394,
+      "ticker": "PETKM",
+      "fisher": -1.5627,
+      "type": "oversold"
+    },
+    {
+      "ticker": "KUTPO",
+      "fisher": -1.5374,
       "type": "oversold"
     },
     {
@@ -377,18 +352,8 @@
       "type": "oversold"
     },
     {
-      "ticker": "TCELL",
-      "fisher": -1.5307,
-      "type": "oversold"
-    },
-    {
-      "ticker": "SEYKM",
-      "fisher": -1.5039,
-      "type": "oversold"
-    },
-    {
-      "ticker": "EMKEL",
-      "fisher": -1.5022,
+      "ticker": "VESBE",
+      "fisher": -1.5359,
       "type": "oversold"
     },
     {
@@ -397,8 +362,8 @@
       "type": "oversold"
     },
     {
-      "ticker": "KTLEV",
-      "fisher": 2.8547,
+      "ticker": "KNFRT",
+      "fisher": 2.8959,
       "type": "overbought"
     },
     {
@@ -407,13 +372,13 @@
       "type": "overbought"
     },
     {
-      "ticker": "KNFRT",
-      "fisher": 2.5197,
+      "ticker": "MHRGY",
+      "fisher": 2.4184,
       "type": "overbought"
     },
     {
-      "ticker": "MHRGY",
-      "fisher": 2.4184,
+      "ticker": "KTLEV",
+      "fisher": 2.3613,
       "type": "overbought"
     },
     {
@@ -422,18 +387,18 @@
       "type": "overbought"
     },
     {
+      "ticker": "ASELS",
+      "fisher": 2.2366,
+      "type": "overbought"
+    },
+    {
       "ticker": "BIMAS",
       "fisher": 2.0712,
       "type": "overbought"
     },
     {
-      "ticker": "ASELS",
-      "fisher": 2.0698,
-      "type": "overbought"
-    },
-    {
       "ticker": "TOASO",
-      "fisher": 2.0184,
+      "fisher": 2.0279,
       "type": "overbought"
     },
     {
